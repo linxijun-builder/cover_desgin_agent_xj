@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+# Local generation outputs
+outputs/
+generated_images/
+*.tmp
+
+# Local editor state
+.idea/
+.vscode/
+
